@@ -15,7 +15,7 @@ public class Ej10 {
         }
 
         do {
-            System.out.println("Menú");
+            System.out.println("\nMenú");
             System.out.println("0) salir");
             System.out.println("1) listar las palabras y sus longitudes");
             System.out.println("2) buscar un fragmento y mostrar qué palabras lo contienen (sin mayúsculas)");
@@ -35,6 +35,7 @@ public class Ej10 {
                     break;
                 case(2):
                     System.out.println("Introduzca el fragmento a buscar: ");
+                    sc.nextLine();
                     String busca = sc.nextLine();
                     for (int i = 0; i < tamanho; i++) {
                         if (palabras[i].contains(busca)){
@@ -44,6 +45,7 @@ public class Ej10 {
                     break;
                 case(3):
                     System.out.println("Introduzca una longitud: ");
+                    sc.nextLine();
                     int longitud = sc.nextInt();
                     for (int i = 0; i < tamanho; i++) {
                         if (palabras[i].length()>longitud){
@@ -53,6 +55,7 @@ public class Ej10 {
                     break;
                 case(4):
                     System.out.println("Introduzca una palabra");
+                    sc.nextLine();
                     String sust = sc.nextLine();
                     int pos;
                     do {
