@@ -20,14 +20,14 @@ public class Ej6 {
             cont=0;
             for (int j = 0; j < palabras[i].length(); j++) {
                 letra=String.valueOf(palabras[i].charAt(j)).toLowerCase();
-                if (letra.matches("[aeiouáéíóú]")){
+                if ("aeiouáéíóú".contains(letra)){
                     cont++;
                     total++;
                 }
 
                 /*
                 2ªopción:
-                if ("aeiouáéíóú".contains(letra)){
+                if (letra.matches("[aeiouáéíóú]")){
                     cont++;
                     total++;
                 }
